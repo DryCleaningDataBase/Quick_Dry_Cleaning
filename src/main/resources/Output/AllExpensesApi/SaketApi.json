@@ -1,5 +1,17 @@
 [ {
   "Store Name" : "Saket",
+  "Date" : "23 Nov 2026",
+  "Narration" : "Nikal (S4001)",
+  "Paid To" : "Liaison",
+  "Amount" : "280"
+}, {
+  "Store Name" : "Saket",
+  "Date" : "22 Nov 2026",
+  "Narration" : "Shivam Weave Edit Private Limited (S4013)]",
+  "Paid To" : "Liaison",
+  "Amount" : "1000"
+}, {
+  "Store Name" : "Saket",
   "Date" : "21 Nov 2026",
   "Narration" : "cash deposit send to green park ajay ji",
   "Paid To" : "Office Deposit",
