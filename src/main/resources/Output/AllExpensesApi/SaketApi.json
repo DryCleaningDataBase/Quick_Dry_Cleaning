@@ -1,6 +1,12 @@
 [ {
   "Store Name" : "Saket",
   "Date" : "23 Nov 2026",
+  "Narration" : "water 2 bottel",
+  "Paid To" : "Drinking Water",
+  "Amount" : "100"
+}, {
+  "Store Name" : "Saket",
+  "Date" : "23 Nov 2026",
   "Narration" : "Nikal (S4001)",
   "Paid To" : "Liaison",
   "Amount" : "280"

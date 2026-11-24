@@ -1,5 +1,11 @@
 [ {
   "Store Name" : "Defence Colony",
+  "Date" : "23 Nov 2026",
+  "Narration" : "Commission 8 bill",
+  "Paid To" : "Liaison",
+  "Amount" : "1830"
+}, {
+  "Store Name" : "Defence Colony",
   "Date" : "21 Nov 2026",
   "Narration" : "commision 3462 3467",
   "Paid To" : "Liaison",
