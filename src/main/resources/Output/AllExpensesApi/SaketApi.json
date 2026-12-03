@@ -1,1 +1,13 @@
-[ ]
+[ {
+  "Store Name" : "Saket",
+  "Date" : "02 Dec 2026",
+  "Narration" : "santosh (S4025  S4026 S4074)",
+  "Paid To" : "Liaison",
+  "Amount" : "330"
+}, {
+  "Store Name" : "Saket",
+  "Date" : "02 Dec 2026",
+  "Narration" : "manoj and aman",
+  "Paid To" : "Tea & Refreshments",
+  "Amount" : "800"
+} ]
