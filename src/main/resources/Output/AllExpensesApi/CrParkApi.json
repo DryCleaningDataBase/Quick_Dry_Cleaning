@@ -1,5 +1,11 @@
 [ {
   "Store Name" : "CR Park",
+  "Date" : "04 Dec 2026",
+  "Narration" : "",
+  "Paid To" : "Drinking Water",
+  "Amount" : "100"
+}, {
+  "Store Name" : "CR Park",
   "Date" : "02 Dec 2026",
   "Narration" : "CASH GIVEN TO SIR",
   "Paid To" : "Office Deposit",

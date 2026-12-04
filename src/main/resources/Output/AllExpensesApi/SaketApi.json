@@ -1,5 +1,23 @@
 [ {
   "Store Name" : "Saket",
+  "Date" : "04 Dec 2026",
+  "Narration" : "manoj lal (s4096)",
+  "Paid To" : "Liaison",
+  "Amount" : "240"
+}, {
+  "Store Name" : "Saket",
+  "Date" : "04 Dec 2026",
+  "Narration" : "N K Bakshi (S4087)",
+  "Paid To" : "Liaison",
+  "Amount" : "250"
+}, {
+  "Store Name" : "Saket",
+  "Date" : "04 Dec 2026",
+  "Narration" : "Vijay kumar (S4090 S4091 S4092)",
+  "Paid To" : "Liaison",
+  "Amount" : "914"
+}, {
+  "Store Name" : "Saket",
   "Date" : "03 Dec 2026",
   "Narration" : "send to green park ajay ji",
   "Paid To" : "Office Deposit",
