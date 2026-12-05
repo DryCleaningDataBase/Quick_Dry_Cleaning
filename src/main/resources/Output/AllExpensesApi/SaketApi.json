@@ -1,6 +1,12 @@
 [ {
   "Store Name" : "Saket",
   "Date" : "04 Dec 2026",
+  "Narration" : "Nikhil poter",
+  "Paid To" : "Liaison",
+  "Amount" : "100"
+}, {
+  "Store Name" : "Saket",
+  "Date" : "04 Dec 2026",
   "Narration" : "manoj lal (s4096)",
   "Paid To" : "Liaison",
   "Amount" : "240"
