@@ -1,5 +1,11 @@
 [ {
   "Store Name" : "Defence Colony",
+  "Date" : "06 Dec 2026",
+  "Narration" : "chola kulcha",
+  "Paid To" : "Tea & Refreshments",
+  "Amount" : "675"
+}, {
+  "Store Name" : "Defence Colony",
   "Date" : "05 Dec 2026",
   "Narration" : "office deposit",
   "Paid To" : "Office Deposit",

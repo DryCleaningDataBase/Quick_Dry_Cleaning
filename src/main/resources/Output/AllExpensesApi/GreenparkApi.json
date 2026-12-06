@@ -1,5 +1,11 @@
 [ {
   "Store Name" : "Greenpark",
+  "Date" : "05 Dec 2026",
+  "Narration" : "sent to jaskaran sir home via Vivek",
+  "Paid To" : "Office Deposit",
+  "Amount" : "25000"
+}, {
+  "Store Name" : "Greenpark",
   "Date" : "03 Dec 2026",
   "Narration" : "dump collection",
   "Paid To" : "Waste disposal",
