@@ -1,5 +1,11 @@
 [ {
   "Store Name" : "Saket",
+  "Date" : "07 Dec 2026",
+  "Narration" : "phone repair",
+  "Paid To" : "Maintenance",
+  "Amount" : "600"
+}, {
+  "Store Name" : "Saket",
   "Date" : "04 Dec 2026",
   "Narration" : "Nikhil poter",
   "Paid To" : "Liaison",
