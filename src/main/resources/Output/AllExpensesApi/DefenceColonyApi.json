@@ -1,5 +1,35 @@
 [ {
   "Store Name" : "Defence Colony",
+  "Date" : "16 Dec 2026",
+  "Narration" : "commision 3575",
+  "Paid To" : "Liaison",
+  "Amount" : "60"
+}, {
+  "Store Name" : "Defence Colony",
+  "Date" : "16 Dec 2026",
+  "Narration" : "commision 3562",
+  "Paid To" : "Liaison",
+  "Amount" : "100"
+}, {
+  "Store Name" : "Defence Colony",
+  "Date" : "16 Dec 2026",
+  "Narration" : "commision 3543",
+  "Paid To" : "Liaison",
+  "Amount" : "115"
+}, {
+  "Store Name" : "Defence Colony",
+  "Date" : "16 Dec 2026",
+  "Narration" : "office deposit",
+  "Paid To" : "Office Deposit",
+  "Amount" : "28000"
+}, {
+  "Store Name" : "Defence Colony",
+  "Date" : "14 Dec 2026",
+  "Narration" : "D3534 commission",
+  "Paid To" : "Liaison",
+  "Amount" : "100"
+}, {
+  "Store Name" : "Defence Colony",
   "Date" : "12 Dec 2026",
   "Narration" : "commision 3514",
   "Paid To" : "Liaison",
