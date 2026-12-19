@@ -1,6 +1,12 @@
 [ {
   "Store Name" : "Greenpark",
   "Date" : "19 Dec 2026",
+  "Narration" : "150 rs for gaadi tier puncher repair and deepak ji tea and snacks",
+  "Paid To" : "Tea & Refreshments",
+  "Amount" : "200"
+}, {
+  "Store Name" : "Greenpark",
+  "Date" : "19 Dec 2026",
   "Narration" : "sent to jaskaran sir home via Vivek",
   "Paid To" : "Office Deposit",
   "Amount" : "22000"
