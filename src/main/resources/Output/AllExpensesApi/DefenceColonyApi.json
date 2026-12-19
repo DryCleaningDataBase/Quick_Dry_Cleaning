@@ -1,5 +1,17 @@
 [ {
   "Store Name" : "Defence Colony",
+  "Date" : "19 Dec 2026",
+  "Narration" : "Nimboo mirch",
+  "Paid To" : "Stationary Supplies",
+  "Amount" : "50"
+}, {
+  "Store Name" : "Defence Colony",
+  "Date" : "19 Dec 2026",
+  "Narration" : "office deposit",
+  "Paid To" : "Office Deposit",
+  "Amount" : "5000"
+}, {
+  "Store Name" : "Defence Colony",
   "Date" : "18 Dec 2026",
   "Narration" : "3586 commission",
   "Paid To" : "Liaison",
