@@ -1,6 +1,12 @@
 [ {
   "Store Name" : "CR Park",
   "Date" : "21 Dec 2026",
+  "Narration" : "hanger",
+  "Paid To" : "Maintenance",
+  "Amount" : "2100"
+}, {
+  "Store Name" : "CR Park",
+  "Date" : "21 Dec 2026",
   "Narration" : "",
   "Paid To" : "Drinking Water",
   "Amount" : "100"
