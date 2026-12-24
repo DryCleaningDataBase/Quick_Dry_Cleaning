@@ -1,5 +1,11 @@
 [ {
   "Store Name" : "Greenpark",
+  "Date" : "24 Dec 2026",
+  "Narration" : "auto plant to green park",
+  "Paid To" : "Logistics",
+  "Amount" : "800"
+}, {
+  "Store Name" : "Greenpark",
   "Date" : "21 Dec 2026",
   "Narration" : "g21036 driver commission",
   "Paid To" : "Liaison",
