@@ -1,6 +1,12 @@
 [ {
   "Store Name" : "Defence Colony",
   "Date" : "25 Dec 2026",
+  "Narration" : "porter plant to defence colony",
+  "Paid To" : "Stationary Supplies",
+  "Amount" : "180"
+}, {
+  "Store Name" : "Defence Colony",
+  "Date" : "25 Dec 2026",
   "Narration" : "D3618",
   "Paid To" : "Liaison",
   "Amount" : "130"

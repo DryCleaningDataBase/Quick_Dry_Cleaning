@@ -1,6 +1,24 @@
 [ {
   "Store Name" : "Greenpark",
   "Date" : "25 Dec 2026",
+  "Narration" : "g21103 g21106 g21120  g21121 5 % commission",
+  "Paid To" : "Liaison",
+  "Amount" : "125"
+}, {
+  "Store Name" : "Greenpark",
+  "Date" : "25 Dec 2026",
+  "Narration" : "auto drop to palika bhawan",
+  "Paid To" : "Logistics",
+  "Amount" : "200"
+}, {
+  "Store Name" : "Greenpark",
+  "Date" : "25 Dec 2026",
+  "Narration" : "press machine repair",
+  "Paid To" : "Maintenance",
+  "Amount" : "1100"
+}, {
+  "Store Name" : "Greenpark",
+  "Date" : "25 Dec 2026",
   "Narration" : "sent to jaskaran sir home via Vivek",
   "Paid To" : "Office Deposit",
   "Amount" : "26000"
