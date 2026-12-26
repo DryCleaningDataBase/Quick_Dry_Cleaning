@@ -1,5 +1,17 @@
 [ {
   "Store Name" : "Defence Colony",
+  "Date" : "26 Dec 2026",
+  "Narration" : "commision 3647",
+  "Paid To" : "Liaison",
+  "Amount" : "140"
+}, {
+  "Store Name" : "Defence Colony",
+  "Date" : "26 Dec 2026",
+  "Narration" : "auto",
+  "Paid To" : "Marketting",
+  "Amount" : "150"
+}, {
+  "Store Name" : "Defence Colony",
   "Date" : "25 Dec 2026",
   "Narration" : "porter plant to defence colony",
   "Paid To" : "Stationary Supplies",
