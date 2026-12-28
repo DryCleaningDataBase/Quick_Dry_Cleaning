@@ -1,5 +1,23 @@
 [ {
   "Store Name" : "Defence Colony",
+  "Date" : "28 Dec 2026",
+  "Narration" : "office deposit",
+  "Paid To" : "Office Deposit",
+  "Amount" : "10000"
+}, {
+  "Store Name" : "Defence Colony",
+  "Date" : "28 Dec 2026",
+  "Narration" : "dafoo pant",
+  "Paid To" : "Water bill",
+  "Amount" : "180"
+}, {
+  "Store Name" : "Defence Colony",
+  "Date" : "28 Dec 2026",
+  "Narration" : "commision 3656",
+  "Paid To" : "Liaison",
+  "Amount" : "600"
+}, {
+  "Store Name" : "Defence Colony",
   "Date" : "27 Dec 2026",
   "Narration" : "D3644 commission",
   "Paid To" : "Liaison",

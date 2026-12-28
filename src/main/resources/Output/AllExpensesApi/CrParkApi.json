@@ -1,5 +1,11 @@
 [ {
   "Store Name" : "CR Park",
+  "Date" : "28 Dec 2026",
+  "Narration" : "customer  curtains rings 2 side",
+  "Paid To" : "Maintenance",
+  "Amount" : "40"
+}, {
+  "Store Name" : "CR Park",
   "Date" : "27 Dec 2026",
   "Narration" : "wait machine",
   "Paid To" : "Stationary Supplies",
