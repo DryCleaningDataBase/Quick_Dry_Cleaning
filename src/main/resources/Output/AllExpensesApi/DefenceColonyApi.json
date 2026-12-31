@@ -1,5 +1,11 @@
 [ {
   "Store Name" : "Defence Colony",
+  "Date" : "31 Dec 2026",
+  "Narration" : "commision 3652 48",
+  "Paid To" : "Accessory Bills",
+  "Amount" : "100"
+}, {
+  "Store Name" : "Defence Colony",
   "Date" : "30 Dec 2026",
   "Narration" : "auto",
   "Paid To" : "Tea & Refreshments",
