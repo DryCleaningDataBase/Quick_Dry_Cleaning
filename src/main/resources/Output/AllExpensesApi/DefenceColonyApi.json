@@ -1,1 +1,31 @@
-[ ]
+[ {
+  "Store Name" : "Defence Colony",
+  "Date" : "02 Jan 2027",
+  "Narration" : "commision 3681",
+  "Paid To" : "Liaison",
+  "Amount" : "80"
+}, {
+  "Store Name" : "Defence Colony",
+  "Date" : "02 Jan 2027",
+  "Narration" : "commision  D3668",
+  "Paid To" : "Liaison",
+  "Amount" : "90"
+}, {
+  "Store Name" : "Defence Colony",
+  "Date" : "02 Jan 2027",
+  "Narration" : "office deposit",
+  "Paid To" : "Office Deposit",
+  "Amount" : "10000"
+}, {
+  "Store Name" : "Defence Colony",
+  "Date" : "02 Jan 2027",
+  "Narration" : "commision  D3668",
+  "Paid To" : "Liaison",
+  "Amount" : "90"
+}, {
+  "Store Name" : "Defence Colony",
+  "Date" : "02 Jan 2027",
+  "Narration" : "priyanshu tea",
+  "Paid To" : "Tea & Refreshments",
+  "Amount" : "400"
+} ]
